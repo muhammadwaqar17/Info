@@ -65,7 +65,7 @@
     let rt;
     window.addEventListener('resize', () => {
       clearTimeout(rt);
-      rt = setTimeout(() => { if (window.innerWidth > 760) closeMenu(); }, 100);
+      rt = setTimeout(() => { if (window.innerWidth > 900) closeMenu(); }, 100);
     });
   }
 

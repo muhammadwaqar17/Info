@@ -90,7 +90,7 @@
     window.addEventListener('resize', () => {
       window.clearTimeout(resizeTimer);
       resizeTimer = window.setTimeout(() => {
-        if (window.innerWidth > 760) {
+        if (window.innerWidth > 900) {
           closeMenu();
         }
       }, 100);
